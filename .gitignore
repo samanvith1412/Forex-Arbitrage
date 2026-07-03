@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+
+# CMake build directory
+build/
+
+# Simulation output logs
+arbitrage_results_cpp.csv
+
+# Dataset (large file — download separately)
+filtered_data_set.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
