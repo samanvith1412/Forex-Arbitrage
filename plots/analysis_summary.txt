@@ -1,0 +1,12 @@
+================ FOREX ARBITRAGE SIMULATION STATISTICS ================
+Total Profitable Opportunities:  12
+Max Net Profit Margin:          2.0842%
+Average Net Profit Margin:      1.3685%
+Average Cycle Length (Hops):    4.0 hops
+
+---------------- LATENCY STATISTICS (Microseconds) ----------------
+Average Latency:                 566.51 μs
+Median Latency (p50):            494.70 μs
+90th Percentile (p90):           730.67 μs
+99th Percentile (p99):           840.09 μs
+=======================================================================
